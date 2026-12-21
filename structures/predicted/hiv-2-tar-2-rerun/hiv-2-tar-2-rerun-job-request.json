@@ -1,0 +1,17 @@
+[{
+ "name": "HIV-2-TAR-2 RE-RUN",
+ "modelSeeds": [
+  "1426565775"
+ ],
+ "sequences": [
+  {
+   "rnaSequence": {
+    "sequence": "GGCAGAUUGAGCCCUGGGAGGUUCUCUGCC",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

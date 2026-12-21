@@ -1,0 +1,24 @@
+[{
+ "name": "HIV-1-TAT-TAR-1-UPPSTEMLOOP",
+ "modelSeeds": [
+  "127776437"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "ACEMEPVDPRLEPWKHPGSQPKTACTNCYCKKCCFHCQVCFITKALGISYGRKKRRQRRR",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "rnaSequence": {
+    "sequence": "GAGCCUGGGAGCUC",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,35 @@
+# Equilibration.
+#
+#   namd3 +p8 +devices 0 equil.namd > equil.log
+#
+# The Methods give two equilibration lengths:
+#   10,000 steps   before unbiased production
+#   100,000 steps  before SMD
+#
+# Set `run` below to whichever applies. At a 2 fs timestep these are 20 ps and
+# 200 ps respectively, both short for a solvated nucleic acid system.
+
+set prefix              ../prep/build/SYSTEM/SYSTEM
+set outprefix           equil
+set inprefix            min
+
+source                  common.namd
+source                  ../prep/build/SYSTEM/cell.namd
+
+bincoordinates          $inprefix.coor
+outputName              $outprefix
+
+temperature             310
+
+# ---- NPT: let the box relax before production -------------------------
+# The Methods do not state the ensemble.
+useGroupPressure        yes
+useFlexibleCell         no
+useConstantArea         no
+langevinPiston          on
+langevinPistonTarget    1.01325
+langevinPistonPeriod    200.0
+langevinPistonDecay     100.0
+langevinPistonTemp      310
+
+run                     10000           # 10000 unbiased / 100000 SMD

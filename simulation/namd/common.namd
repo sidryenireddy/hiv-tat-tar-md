@@ -1,0 +1,54 @@
+# Shared NAMD3 settings -- included by min / equil / prod / smd.
+#
+# Temperature, periodic boundaries and the AMBER force fields follow the
+# Methods section. Cutoffs, PME settings, the integrator and the thermostat
+# are conventional choices made here.
+
+# ---- force field ------------------------------------------------------
+amber                   on
+parmfile                $prefix.prmtop
+ambercoor               $prefix.inpcrd
+
+exclude                 scaled1-4
+1-4scaling              0.833333        # standard for AMBER
+scnb                    2.0
+
+# ---- nonbonded --------------------------------------------------------
+cutoff                  9.0
+switching               off             # AMBER uses a hard cutoff
+pairlistdist            11.0
+stepspercycle           10
+pairlistsPerCycle       2
+
+# ---- PME --------------------------------------------------------------
+PME                     yes
+PMEGridSpacing          1.0
+PMETolerance            1.0e-6
+
+# ---- integrator -------------------------------------------------------
+timestep                2.0             # fs; requires rigidBonds
+rigidBonds              all
+rigidTolerance          1.0e-8
+nonbondedFreq           1
+fullElectFrequency      2
+
+# ---- temperature ------------------------------------------------------
+langevin                on
+langevinDamping         1.0             # 1/ps
+langevinTemp            310
+langevinHydrogen        off
+
+# ---- output -----------------------------------------------------------
+outputEnergies          5000
+outputTiming            5000
+restartfreq             50000
+dcdfreq                 2500            # 5 ps per frame at 2 fs
+xstFreq                 2500
+binaryoutput            yes
+binaryrestart           yes
+wrapAll                 on
+wrapWater               on
+
+# ---- GPU --------------------------------------------------------------
+# NAMD3 GPU-resident mode. Comment out for CPU builds.
+CUDASOAintegrate        on

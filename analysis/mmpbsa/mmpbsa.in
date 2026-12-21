@@ -1,0 +1,39 @@
+MMPBSA input -- Tat/TAR binding free energy
+#
+# MMPBSA.py from AmberTools23 with TAR as the receptor and Tat as the ligand,
+# per the Methods. The frame range, stride, solvent model, salt concentration
+# and entropy method are set here.
+#
+# Entropy comes from normal-mode analysis, which is expensive, so
+# `nminterval` subsamples heavily. Quasi-harmonic analysis and interaction
+# entropy are the usual alternatives and give different values.
+
+&general
+   startframe       = 1,
+   endframe         = 20000,
+   interval         = 10,
+   verbose          = 2,
+   keep_files       = 0,
+   netcdf           = 1,
+/
+
+&gb
+   igb              = 5,
+   saltcon          = 0.150,
+/
+
+&pb
+   istrng           = 0.150,
+   inp              = 1,
+   radiopt          = 0,
+/
+
+&nmode
+   nmstartframe     = 1,
+   nmendframe       = 20000,
+   nminterval       = 500,
+   nmode_igb        = 1,
+   nmode_istrng     = 0.150,
+   maxcyc           = 10000,
+   drms             = 0.001,
+/

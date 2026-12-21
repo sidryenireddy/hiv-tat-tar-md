@@ -1,0 +1,20 @@
+# Minimization.
+#
+#   namd3 +p8 +devices 0 min.namd > min.log
+#
+# Set `prefix` to the tleap output prefix, e.g.
+#   set prefix ../prep/build/hiv-1-tat-tar-1/hiv-1-tat-tar-1
+#
+# The Methods state that each system was energy minimized without giving a
+# step count; 10,000 steps are used here.
+
+set prefix              ../prep/build/SYSTEM/SYSTEM
+set outprefix           min
+
+source                  common.namd
+source                  ../prep/build/SYSTEM/cell.namd
+
+temperature             0
+outputName              $outprefix
+
+minimize                10000

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: >-
+  Structures, simulation inputs, and analysis code for HIV-1 and HIV-2 Tat-TAR
+  complexes
+message: If you use this repository, please cite it and the associated paper.
+type: software
+authors:
+  - family-names: Yenireddy
+    given-names: Sidharth R.
+    affiliation: Academies of Loudoun
+repository-code: https://github.com/sidryenireddy/hiv-tat-tar-md
+doi: 10.5281/zenodo.25509585
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25509585
+    description: Concept DOI for the archived repository
+  - type: doi
+    value: 10.5281/zenodo.25508386
+    description: Representative molecular dynamics trajectories
+abstract: >-
+  AlphaFold 3 predicted structures, experimental reference structures, system
+  preparation and NAMD configurations, and trajectory analysis code for the
+  HIV-1 and HIV-2 Tat-TAR complexes and their truncated constructs.
+keywords:
+  - HIV
+  - Tat
+  - TAR
+  - RNA
+  - molecular dynamics
+  - AlphaFold
+preferred-citation:
+  type: article
+  title: >-
+    Structural and Dynamical Differences Between HIV-1 and HIV-2 Tat-TAR
+    Complexes and Their Truncated Constructs
+  authors:
+    - family-names: Yenireddy
+      given-names: Sidharth R.
+      affiliation: Academies of Loudoun

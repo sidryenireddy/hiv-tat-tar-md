@@ -1,0 +1,24 @@
+[{
+ "name": "HIV-1-TAT-TAR-1-3BP",
+ "modelSeeds": [
+  "14490606"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "ACEMEPVDPRLEPWKHPGSQPKTACTNCYCKKCCFHCQVCFITKALGISYGRKKRRQRRR",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "rnaSequence": {
+    "sequence": "AGAUCUGAGCCUGGGAGCUCUCU",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

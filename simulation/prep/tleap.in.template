@@ -1,0 +1,35 @@
+# tleap input template -- AmberTools23
+#
+# Placeholders substituted by prep_system.sh:
+#   @INPUT_PDB@  structure to parameterize
+#   @PADDING@    solvent box padding in angstroms
+#   @PREFIX@     output file prefix
+#
+# Force fields, water model and Na+ neutralization follow the Methods
+# section; the box shape and remaining settings are set here.
+
+source leaprc.protein.ff19SB
+source leaprc.RNA.OL3
+source leaprc.water.tip3p
+
+# NOTE: ff19SB was parameterized against OPC water rather than TIP3P. The
+# Methods specify TIP3P, which is what is used here.
+
+sys = loadpdb @INPUT_PDB@
+
+# Report charge before neutralizing so the ion count is on record.
+charge sys
+
+solvateoct sys TIP3PBOX @PADDING@     # octahedral box
+addions sys Na+ 0                     # Na+ to neutrality
+
+# Uncomment to add bulk salt.
+# addions sys Na+ 0 Cl- 0
+
+saveamberparm sys @PREFIX@.prmtop @PREFIX@.inpcrd
+savepdb       sys @PREFIX@.pdb
+
+charge sys
+check sys
+
+quit

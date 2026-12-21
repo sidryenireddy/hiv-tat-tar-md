@@ -1,0 +1,72 @@
+This repository is covered by two sets of terms.
+
+================================================================================
+1. CODE AND DOCUMENTATION
+================================================================================
+
+simulation/, analysis/, figure-data/, and the README files are released under
+the MIT License below.
+
+Structures in structures/experimental/ are from the RCSB PDB and are in the
+public domain.
+
+================================================================================
+2. PREDICTED STRUCTURES
+================================================================================
+
+The contents of structures/predicted/ are AlphaFold Server Output and are NOT
+covered by the MIT License. They are subject to the AlphaFold Server Output
+Terms of Use at https://alphafoldserver.com/output-terms, reproduced in full at
+structures/predicted/terms_of_use.md. Those terms permit non-commercial use
+only.
+
+Use restrictions, reproduced from those terms as an enforceable provision. You
+must not use nor allow others to use the Output or Derivatives:
+
+1. ON BEHALF OF A COMMERCIAL ORGANIZATION OR IN CONNECTION WITH ANY COMMERCIAL
+   ACTIVITIES, INCLUDING RESEARCH ON BEHALF OF A COMMERCIAL ORGANIZATION, or
+   sharing or using Output or Derivatives in a manner that will grant a
+   commercial organization any rights in Output or Derivatives, in each case
+   aside from indirectly via a scientific publication, open source release or
+   to support journalism.
+2. IN CONNECTION WITH ANY AUTOMATED SYSTEM that predicts the binding or
+   interaction of the protein with ligands or peptides, including, but not
+   limited to, Glide or AutoDock.
+3. TO TRAIN MACHINE LEARNING MODELS OR RELATED TECHNOLOGY FOR BIOMOLECULAR
+   STRUCTURE PREDICTION SIMILAR TO GOOGLE DEEPMIND'S ALPHAFOLD TECHNOLOGY.
+4. WITHOUT PROVIDING CONSPICUOUS NOTICE THAT PUBLISHED OR DISTRIBUTED OUTPUT OR
+   DERIVATIVES ARE PROVIDED UNDER AND SUBJECT TO THESE TERMS AND OF ANY
+   MODIFICATIONS YOU MAKE TO OUTPUT.
+5. TO MISINFORM, MISREPRESENT OR MISLEAD, including misrepresenting your
+   relationship with Google, misrepresenting the origin of Output or
+   Derivatives, distributing misleading claims of expertise or capability made
+   particularly in sensitive areas such as health, or making decisions in
+   domains that affect material or individual rights or well-being.
+6. TO PERFORM OR FACILITATE DANGEROUS, ILLEGAL OR MALICIOUS ACTIVITIES.
+
+The predicted structures here are unmodified AlphaFold Server Output. Only the
+file names were changed, to match the construct names used in the manuscript.
+
+================================================================================
+
+MIT License
+
+Copyright (c) 2026 Sid Yenireddy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
