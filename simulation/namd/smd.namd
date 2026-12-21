@@ -1,0 +1,44 @@
+# Steered MD: constant-velocity pulling.
+#
+# Driven by ../smd/run_replicates.sh, which substitutes SYSTEM, REPLICATE and
+# the three SMDDir components per run.
+#
+# Velocity, run length and replicate count follow the Methods: 0.00005
+# A/timestep, 3,000,000 steps (6 ns), and 10 replicates per structure with
+# randomized pulling directions. The spring constant and the fixed and pulled
+# groups are set here.
+#
+# NOTE: 3,000,000 steps at 0.00005 A/timestep displaces the pulled group by
+# 150 A, matching the truncated-construct panels of Figure 8. The full-length
+# panels in 8a extend to 200 A, which corresponds to 4,000,000 steps.
+
+set prefix              ../prep/build/SYSTEM/SYSTEM
+set outprefix           smd-REPLICATE
+set inprefix            equil
+
+source                  common.namd
+source                  ../prep/build/SYSTEM/cell.namd
+
+bincoordinates          $inprefix.coor
+binvelocities           $inprefix.vel
+extendedSystem          $inprefix.xsc
+outputName              $outprefix
+
+# Pulling in a fixed box: NVT, no barostat. The Methods do not state the
+# SMD ensemble.
+
+# ---- hold the receptor ------------------------------------------------
+fixedAtoms              on
+fixedAtomsFile          ../prep/build/SYSTEM/fixed.pdb
+fixedAtomsCol           B
+
+# ---- pull the ligand --------------------------------------------------
+SMD                     on
+SMDFile                 ../prep/build/SYSTEM/smd_ref.pdb
+SMDk                    7.0             # kcal/mol/A^2
+SMDVel                  0.00005         # A/timestep
+SMDDir                  DIRX DIRY DIRZ  # substituted per replicate
+SMDOutputFreq           100
+
+firsttimestep           0
+run                     3000000         # 6 ns at 2 fs

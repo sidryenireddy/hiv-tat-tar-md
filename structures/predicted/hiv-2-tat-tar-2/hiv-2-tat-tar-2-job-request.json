@@ -1,0 +1,23 @@
+[{
+ "name": "HIV-2-TAT-TAR-2",
+ "modelSeeds": [
+  "718918197"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "ACEMEPVDPRLEPWKHPGSQPKTACTNCYCKKCCFHCQVCFITKALGISYGRKKRRQRRR",
+    "count": 1
+   }
+  },
+  {
+   "rnaSequence": {
+    "sequence": "GGCAGAUUGAGCCCUGGGAGGUUCUCUGCC",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

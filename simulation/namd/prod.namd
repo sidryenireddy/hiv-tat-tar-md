@@ -1,0 +1,34 @@
+# Unbiased production: 100 ns.
+#
+#   namd3 +p8 +devices 0 prod.namd > prod.log
+#
+# 100 ns per structure at 310 K with periodic boundaries, per the Methods.
+# At a 2 fs timestep that is 50,000,000 steps. Run here as NPT; the Methods
+# do not state the ensemble.
+#
+# The Methods describe single 100 ns runs rather than replicates, and name
+# that as a limitation of the study.
+
+set prefix              ../prep/build/SYSTEM/SYSTEM
+set outprefix           prod
+set inprefix            equil
+
+source                  common.namd
+source                  ../prep/build/SYSTEM/cell.namd
+
+bincoordinates          $inprefix.coor
+binvelocities           $inprefix.vel
+extendedSystem          $inprefix.xsc
+outputName              $outprefix
+
+useGroupPressure        yes
+useFlexibleCell         no
+useConstantArea         no
+langevinPiston          on
+langevinPistonTarget    1.01325
+langevinPistonPeriod    200.0
+langevinPistonDecay     100.0
+langevinPistonTemp      310
+
+firsttimestep           0
+run                     50000000        # 100 ns at 2 fs  [PAPER length]

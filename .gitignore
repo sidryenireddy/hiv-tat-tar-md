@@ -1,0 +1,33 @@
+# Trajectories and other large simulation output live on Zenodo, not here.
+*.dcd
+*.nc
+*.netcdf
+*.mdcrd
+*.trr
+*.xtc
+*.coor
+*.vel
+*.xsc
+*.restart.*
+*.colvars.state
+
+# AMBER topologies and coordinates are rebuilt by simulation/prep/
+*.prmtop
+*.inpcrd
+simulation/prep/build/
+simulation/smd/runs/
+
+# Analysis output
+analysis/**/results/
+*.png
+!docs/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
