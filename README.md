@@ -32,6 +32,7 @@ python3 analysis/rmsd_rmsf.py --top system.prmtop --traj prod.dcd
 
 | | |
 |---|---|
+| Paper | [10.26434/chemrxiv.15014929/v1](https://doi.org/10.26434/chemrxiv.15014929/v1) |
 | Repository archive | [10.5281/zenodo.25509585](https://doi.org/10.5281/zenodo.25509585) |
 | Trajectories | [10.5281/zenodo.25508386](https://doi.org/10.5281/zenodo.25508386) |
 
